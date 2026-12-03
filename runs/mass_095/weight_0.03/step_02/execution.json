@@ -1,0 +1,144 @@
+{
+  "physical_before": [
+    -0.10713077105392599,
+    0.0,
+    0.10821336173487824,
+    0.0
+  ],
+  "physical_after": [
+    -0.1047437247634741,
+    0.0,
+    0.11935231452259419,
+    0.0
+  ],
+  "mass_before": 1.0,
+  "mass_after": 1.0,
+  "generators_before": [
+    0.1,
+    0.0
+  ],
+  "generators_after": [
+    0.1,
+    0.0
+  ],
+  "radius_before": 0.1,
+  "radius_after": 0.1,
+  "previous_command": 0.14469599981790626,
+  "command": 0.12492179091645217,
+  "prediction": [
+    -0.10474372779243046,
+    7.57239091422855e-10,
+    0.1193521630747759,
+    3.786195457114275e-08
+  ],
+  "observation": [
+    -0.1047437247634741,
+    0.0,
+    0.11935231452259419,
+    0.0
+  ],
+  "sensitivity": [
+    [
+      -2.7535966959505037e-10
+    ],
+    [
+      -5.621926587565612e-10
+    ],
+    [
+      -1.3767983479752519e-08
+    ],
+    [
+      -2.810963293782806e-08
+    ]
+  ],
+  "allowance": [
+    1.0030598963745831e-06,
+    1.0011173276031526e-06,
+    1.0152994818729158e-05,
+    1.0055866380157633e-05
+  ],
+  "gain": [
+    [
+      0.0
+    ]
+  ],
+  "measurement_map": [
+    [
+      -280950.38086449244,
+      -573607.0275983413,
+      -14047519.043224687,
+      -28680351.379917067
+    ]
+  ],
+  "innovation": [
+    3.0289563635044203e-09,
+    -7.57239091422855e-10,
+    1.5144781828624332e-07,
+    -3.786195457114275e-08
+  ],
+  "full_residual": [
+    3.015188380024668e-09,
+    -7.853487243606832e-10,
+    1.5075941911225568e-07,
+    -3.926743621803416e-08
+  ],
+  "gates": {
+    "contraction_margin": 9.659966299091494e-09,
+    "contraction_gate": true,
+    "posterior_margin": -4.171040403974646e-05,
+    "posterior_gate": false,
+    "proposed_radius": 0.10004171040403975,
+    "mapped_allowance": 431.886227268755
+  },
+  "accepted_update": false,
+  "checks": {
+    "gain_map_gap": 2.5977995312710903e-16,
+    "state_excess": 0.0,
+    "command_excess": 0.0,
+    "physical_excess": 0.0,
+    "residual_excess": -1.0000447079945584e-06,
+    "truth_before": true,
+    "truth_after": true,
+    "passed": true
+  },
+  "plan_folder": "step_02/planning/slot_08/retained/outer_00",
+  "predicted_radius": [
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.01162209132970321,
+    0.01162209132970321,
+    0.01162209132970321,
+    0.01162209132970321
+  ],
+  "predicted_gate": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false
+  ],
+  "realized_cost_terms": [
+    0.0,
+    0.0,
+    8.66969658098544e-06,
+    7.820386753566926e-06
+  ],
+  "input_clearance": 0.007130771053925983,
+  "normal_force": 0.0,
+  "increment": 0.0,
+  "observed_margins": [
+    -0.007150771053925983,
+    -0.001,
+    -2e-05
+  ],
+  "push": false,
+  "designated": 8,
+  "step": 2,
+  "first_push_index": null
+}

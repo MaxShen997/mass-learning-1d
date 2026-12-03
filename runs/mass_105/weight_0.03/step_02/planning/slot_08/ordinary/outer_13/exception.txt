@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/tmp/acml-work/env/lib/python3.12/site-packages/pusher_learning/planner.py", line 1277, in solve_plan
+    raise PrototypeFailure(
+pusher_learning._config.PrototypeFailure: allowance_schedule_stagnation: completed=14, final_change=0.96744811, best_change=0.21709393 at iteration 4, elapsed_s=417.5, original_ok=True. This diagnostic stop does not prove convergence is impossible.

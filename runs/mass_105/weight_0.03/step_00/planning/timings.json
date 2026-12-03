@@ -1,0 +1,58 @@
+[
+  {
+    "command": 1,
+    "status": "skipped",
+    "reason": "incoming clearance"
+  },
+  {
+    "command": 2,
+    "status": "nominal_rejected",
+    "reason": "IPOPT candidate unaccepted; SLS and execution were not run"
+  },
+  {
+    "command": 3,
+    "status": "untried_after_acceptance",
+    "physical_cost": 0.003912036454830958,
+    "objective": -0.025847567197441954,
+    "information": 0.9919867884090972
+  },
+  {
+    "command": 4,
+    "status": "untried_after_acceptance",
+    "physical_cost": 0.0014649008498821602,
+    "objective": -0.02830744666352973,
+    "information": 0.9924115837803964
+  },
+  {
+    "command": 5,
+    "status": "untried_after_acceptance",
+    "physical_cost": 0.0009292671726462217,
+    "objective": -0.028849523537117772,
+    "information": 0.9926263569921332
+  },
+  {
+    "command": 6,
+    "status": "untried_after_acceptance",
+    "physical_cost": 0.0009292671019838055,
+    "objective": -0.028849523540823343,
+    "information": 0.9926263547602383
+  },
+  {
+    "command": 7,
+    "status": "untried_after_acceptance",
+    "physical_cost": 0.000929267491629612,
+    "objective": -0.028849523541100954,
+    "information": 0.9926263677576856
+  },
+  {
+    "command": 8,
+    "status": "accepted",
+    "physical_cost": 0.0009292678321943118,
+    "objective": -0.02884952354134062,
+    "information": 0.9926263791178311,
+    "rank": 1,
+    "ordinary_stop": "allowance_schedule_stagnation: completed=37, final_change=0.267119011, best_change=0.0325933536 at iteration 27, elapsed_s=881.8, original_ok=True. This diagnostic stop does not prove convergence is impossible.",
+    "retained": "slot_08/ordinary/outer_26",
+    "plan": "slot_08/retained/outer_00"
+  }
+]

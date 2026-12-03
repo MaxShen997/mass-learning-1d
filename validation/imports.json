@@ -1,0 +1,30 @@
+{
+  "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+  "prefix": "isolated non-editable installation",
+  "paths": {
+    "pusher_learning": "lib/python3.12/site-packages/pusher_learning/__init__.py",
+    "pusher_learning.episode": "lib/python3.12/site-packages/pusher_learning/episode.py",
+    "gpu_sls.gpu_admm": "lib/python3.12/site-packages/gpu_sls/gpu_admm.py",
+    "gpu_sls.gpu_sls": "lib/python3.12/site-packages/gpu_sls/gpu_sls.py",
+    "gpu_sls.sqp": "lib/python3.12/site-packages/gpu_sls/sqp.py",
+    "mujodico.mjx": "lib/python3.12/site-packages/mujodico/mjx/__init__.py",
+    "mujodico.mjx._src.solver": "lib/python3.12/site-packages/mujodico/mjx/_src/solver.py",
+    "mujodico.trajopt._src.ipopt_trajopt": "lib/python3.12/site-packages/mujodico/trajopt/_src/ipopt_trajopt.py",
+    "immrax": "lib/python3.12/site-packages/immrax/__init__.py",
+    "jax": "lib/python3.12/site-packages/jax/__init__.py",
+    "cyipopt": "lib/python3.12/site-packages/cyipopt/__init__.py"
+  },
+  "sha256": {
+    "pusher_learning": "4367d967c46074ee5136f3c78519d8ed82c6563a856661966a2d5cba21bbfec9",
+    "pusher_learning.episode": "ace2b97cdcfe00e6fce17b3ed4c65aafa97569b0e851e1c73bf3df546bb04b58",
+    "gpu_sls.gpu_admm": "c6e9f3b576021d119074584605458015f62b4b69f3ff53496eda7ef1cdad4090",
+    "gpu_sls.gpu_sls": "368d9d4d76b466dec7c1384d29d4856597ed3d0f20f65d5a7ae7cbb6b1a1fcf1",
+    "gpu_sls.sqp": "c248b89ef2e97c951feec1cbe86878c2220f96ddf24b781ea6568e4c74cf0a46",
+    "mujodico.mjx": "ff869d8e1e1712039dd2e2be395faa7b2206da23e7e672268c18b3c88d7af176",
+    "mujodico.mjx._src.solver": "fe938b5bed13796a6df2326b57c3dc53be8630dbccbf05dd9d15ed60be0afdb5",
+    "mujodico.trajopt._src.ipopt_trajopt": "97a7c71f8219bdd2d21c71d04d256176b79f15996df744e58b974709e66c7075",
+    "immrax": "b7c4bfc9dd1da86b59053107e1258502f4dc7f381e4425b17a59f298aef2cb61",
+    "jax": "ced6226d35f48b1b742f323ba6faf4bc65c4f6f891f3c2c50c59c0d4fe1c16d5",
+    "cyipopt": "1c6b8fa4f4e4c96ffeb823c553834b112f4f30bf09342f892662c314ce0be70c"
+  }
+}

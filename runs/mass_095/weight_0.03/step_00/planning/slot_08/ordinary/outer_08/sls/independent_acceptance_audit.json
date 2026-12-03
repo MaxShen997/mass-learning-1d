@@ -1,0 +1,81 @@
+{
+  "checks": {
+    "admm": true,
+    "tube": true,
+    "response": true,
+    "allowance": true,
+    "correction": true,
+    "physical": true,
+    "separation": true,
+    "supported": true,
+    "both_insertion_indices": true
+  },
+  "passed": true,
+  "rows": [
+    {
+      "iteration": 0,
+      "tube": 0.0022325495535941097,
+      "response": 54221481.517756425,
+      "shortfall": 0.03074224576206243,
+      "correction": 5.730071162465919e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 1,
+      "tube": 0.05398849702496161,
+      "response": 0.3631134980028634,
+      "shortfall": 0.05917893699634624,
+      "correction": 8.593646607843454e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 2,
+      "tube": 0.002439810202307935,
+      "response": 0.49279867418764894,
+      "shortfall": 0.0011097349384834344,
+      "correction": 8.590768156039532e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 3,
+      "tube": 3.8035634734173707e-07,
+      "response": 0.0,
+      "shortfall": 1.1779538995615457e-07,
+      "correction": 6.438790341115154e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 4,
+      "tube": 5.631574727382738e-09,
+      "response": 0.0,
+      "shortfall": 3.3860430482127515e-06,
+      "correction": 3.2135308034061297e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 5,
+      "tube": 3.3860435838389824e-06,
+      "response": 0.0,
+      "shortfall": 1.3852480155278346e-06,
+      "correction": 9.568847911708803e-10,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 6,
+      "tube": 1.737429644599331e-13,
+      "response": 0.0,
+      "shortfall": 4.956451915560933e-14,
+      "correction": 2.4196889213580293e-07,
+      "admm": true,
+      "schedule_exact": true
+    }
+  ],
+  "physical": -1.36075791187694,
+  "separation": 0.0
+}

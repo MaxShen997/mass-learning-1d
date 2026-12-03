@@ -1,0 +1,160 @@
+{
+  "checks": [
+    {
+      "command": 1,
+      "physical_input": [
+        -0.11,
+        0.0,
+        0.0,
+        0.0,
+        1.05,
+        0.03820107941595737
+      ],
+      "next_state_difference": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clearance_difference_m": 0.0,
+      "force_difference_N": 0.0
+    },
+    {
+      "command": 2,
+      "physical_input": [
+        -0.1094906522744539,
+        0.0,
+        0.02546738627730492,
+        0.0,
+        1.05,
+        0.09946952881835919
+      ],
+      "next_state_difference": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clearance_difference_m": 0.0,
+      "force_difference_N": 0.0
+    },
+    {
+      "command": 3,
+      "physical_input": [
+        -0.10799460931502708,
+        0.0,
+        0.0748021479713411,
+        0.0,
+        1.05,
+        0.09593761599978909
+      ],
+      "next_state_difference": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clearance_difference_m": 0.0,
+      "force_difference_N": 0.0
+    },
+    {
+      "command": 4,
+      "physical_input": [
+        -0.10621676011522095,
+        0.0,
+        0.08889245999030643,
+        0.0,
+        1.05,
+        0.16414194266793417
+      ],
+      "next_state_difference": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clearance_difference_m": 0.0,
+      "force_difference_N": 0.0
+    },
+    {
+      "command": 5,
+      "physical_input": [
+        -0.10343558447971311,
+        0.0,
+        0.1390587817753916,
+        0.0,
+        1.05,
+        0.13138182811824298
+      ],
+      "next_state_difference": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clearance_difference_m": 0.0,
+      "force_difference_N": 0.0
+    },
+    {
+      "command": 6,
+      "physical_input": [
+        -0.1007567682263006,
+        0.0,
+        0.13394081267062585,
+        0.0,
+        1.05,
+        0.10839321147443182
+      ],
+      "next_state_difference": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clearance_difference_m": 0.0,
+      "force_difference_N": 0.0
+    },
+    {
+      "command": 7,
+      "physical_input": [
+        -0.098418586655504,
+        0.0,
+        0.11690907853982983,
+        0.0,
+        1.05,
+        0.10726718884204339
+      ],
+      "next_state_difference": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clearance_difference_m": 0.0,
+      "force_difference_N": 0.0
+    },
+    {
+      "command": 8,
+      "physical_input": [
+        -0.09692939847004743,
+        0.00017290436544869156,
+        0.07445940927282813,
+        0.008645218272434578,
+        1.05,
+        0.020213122500708527
+      ],
+      "next_state_difference": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clearance_difference_m": 0.0,
+      "force_difference_N": 0.0
+    }
+  ],
+  "max_state_error": 0.0,
+  "max_force_error_N": 0.0,
+  "max_clearance_error_m": 0.0,
+  "passed": true
+}

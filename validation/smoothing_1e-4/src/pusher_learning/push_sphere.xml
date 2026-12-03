@@ -1,0 +1,30 @@
+
+<mujoco model="push_shpere_1d">
+
+  <option timestep="0.02"  />
+  <option integrator="implicitfast" />
+  <option iterations="20" tolerance="1e-5" />
+
+  <default>
+    <geom condim="1" />
+  </default>
+
+  <worldbody>
+
+    <body name="pusher" pos="0 0 0">
+      <joint name="pusher_slide" type="slide" axis="1 0 0" range="-2 2" />
+      <geom type="sphere" size="0.05" mass="0.1" rgba="1 0 0 1" />
+    </body>
+
+    <body name="object" pos="0 0 0">
+      <joint name="object_slide" type="slide" axis="1 0 0" range="-2 2" damping="10" />
+      <geom type="sphere" size="0.05" mass="1" rgba="0 0 1 1" />
+    </body>
+
+  </worldbody>
+
+  <actuator>
+    <velocity name="pusher_vel" joint="pusher_slide" kv="10" ctrlrange="-2 2" />
+  </actuator>
+
+</mujoco>

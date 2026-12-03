@@ -1,0 +1,23 @@
+{
+  "state_min_width": 0.09999999999999999,
+  "command_min_width": 0.5,
+  "empirical_support": {
+    "low": [
+      -1.5,
+      -1.5,
+      -2.0,
+      -2.0,
+      0.001,
+      -0.8
+    ],
+    "high": [
+      1.5,
+      1.5,
+      2.0,
+      2.0,
+      100.0,
+      0.8
+    ]
+  },
+  "note": "Physical/calibrated limits reserve asymmetric SLS widths once, then intersect local trust"
+}

@@ -1,0 +1,35 @@
+{
+  "status": -1,
+  "accepted": false,
+  "initial_defect": 0.00023376391147625553,
+  "physical_defect": 0.00023522570766821947,
+  "generator_defect": 0.0001403622293171987,
+  "other_defect": 4.8383609156488205e-05,
+  "worst_stage_coordinate": [
+    0,
+    1
+  ],
+  "minimum_stage_inequality": -8.899106418609135e-05,
+  "minimum_terminal_inequality": 0.047069275176460465,
+  "variable_bound_excess": 0.0,
+  "propagated_generator_gap": 0.00015220183453991745,
+  "physical_cost": 0.0034624298685543425,
+  "cost_terms": [
+    0.000868170671383467,
+    0.000499170316650905,
+    0.00016577301161201162,
+    0.0019293158689079593
+  ],
+  "objective": -0.026353410813819506,
+  "optimized_information": 0.9945743335239563,
+  "independently_propagated_information": 0.9944821087468094,
+  "information_score_gap": 9.222477714687649e-05,
+  "stage_information": 0.9938613560791281,
+  "message": "b'Maximum number of iterations exceeded (can be specified by an option).'",
+  "solver_time": 6.205280763999781,
+  "wall_time": 6.209041465000155,
+  "reported_iterations": null,
+  "maximum_nominal_state_change": 0.16648133718986285,
+  "maximum_command_change": 0.24972361238764718,
+  "nominal_empirical_support_margin": 0.45324273785310937
+}

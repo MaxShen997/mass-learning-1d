@@ -1,0 +1,5 @@
+{
+  "outer": 13,
+  "operation": "allowance_schedule_stagnation",
+  "error": "pusher_learning._config.PrototypeFailure: allowance_schedule_stagnation: completed=14, final_change=0.96744811, best_change=0.21709393 at iteration 4, elapsed_s=417.5, original_ok=True. This diagnostic stop does not prove convergence is impossible."
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "iteration": 0,
+    "completed": 1,
+    "admm_converged": true,
+    "admm_iterations": 2,
+    "admm_primal": 5.363211395701272e-07,
+    "admm_dual": 0.0005363211395701271,
+    "sls_flag": true,
+    "seconds": 5.197760264999488,
+    "tube_change": 0.0008564159032048525,
+    "response_change": 4159147.617815938,
+    "correction": 5.363211395701272e-07,
+    "physical_violation": -1.3687060651648186,
+    "remainder_shortfall": 0.0006499388715463598,
+    "accepted": false,
+    "separation_violation": 0.0,
+    "admm_primal_tolerance": 0.001,
+    "admm_dual_tolerance": 0.001
+  }
+]

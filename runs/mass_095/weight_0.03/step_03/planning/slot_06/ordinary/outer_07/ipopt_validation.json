@@ -1,0 +1,35 @@
+{
+  "status": 0,
+  "accepted": true,
+  "initial_defect": 4.744158979573963e-32,
+  "physical_defect": 7.463474283042615e-14,
+  "generator_defect": 1.3572476476042539e-14,
+  "other_defect": 0.0,
+  "worst_stage_coordinate": [
+    2,
+    2
+  ],
+  "minimum_stage_inequality": 2.2004340818121986e-05,
+  "minimum_terminal_inequality": 0.04999999462034391,
+  "variable_bound_excess": 0.0,
+  "propagated_generator_gap": 1.3572476476042539e-14,
+  "physical_cost": 0.0004111439512743226,
+  "cost_terms": [
+    0.00012771292306834077,
+    2.659067637241173e-05,
+    2.9453949032247036e-05,
+    0.00022738640280132305
+  ],
+  "objective": -0.029255912375749395,
+  "optimized_information": 0.9889018775674921,
+  "independently_propagated_information": 0.9889018775674573,
+  "information_score_gap": 3.4861002973229915e-14,
+  "stage_information": 0.9889018775674573,
+  "message": "b'Algorithm terminated successfully at a locally optimal point, satisfying the convergence tolerances (can be specified by options).'",
+  "solver_time": 0.15503129599892418,
+  "wall_time": 0.1578939150003862,
+  "reported_iterations": null,
+  "maximum_nominal_state_change": 6.708219191242648e-08,
+  "maximum_command_change": 3.786100021552219e-07,
+  "nominal_empirical_support_margin": 0.6540585742875323
+}

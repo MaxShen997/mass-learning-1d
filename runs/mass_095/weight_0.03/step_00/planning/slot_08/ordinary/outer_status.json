@@ -1,0 +1,12 @@
+{
+  "best_change": 0.4819337218526391,
+  "best_iteration": 5,
+  "meaningful_reference": 0.4819337218526391,
+  "meaningful_reference_iteration": 5,
+  "stagnation_count": 10,
+  "termination_reason": "allowance_schedule_stagnation",
+  "completed_outer_iterations": 15,
+  "execution_step": 0,
+  "total_planning_seconds": 314.4043466580006,
+  "error": "pusher_learning._config.PrototypeFailure: allowance_schedule_stagnation: completed=15, final_change=0.933835587, best_change=0.481933722 at iteration 5, elapsed_s=314.4, original_ok=True. This diagnostic stop does not prove convergence is impossible."
+}

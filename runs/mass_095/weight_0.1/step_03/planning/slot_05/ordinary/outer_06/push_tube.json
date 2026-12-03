@@ -1,0 +1,41 @@
+{
+  "required": true,
+  "passed": true,
+  "clearance_upper": -2.504914395599911e-05,
+  "normal_force_lower": 1.6116139923340342,
+  "increment_lower": 0.0005862445811847188,
+  "margins": [
+    5.0491439559991075e-06,
+    1.6106139923340344,
+    0.0005662445811847188
+  ],
+  "vo_next_tube_lower": 0.02903760976399079,
+  "vo_next_one_step_lower": 0.029312229059235938,
+  "vo_input_upper": 1.2413464976497885e-05,
+  "mass_range": [
+    0.9,
+    1.1
+  ],
+  "segments": [
+    [
+      "active",
+      "low"
+    ]
+  ],
+  "qualification": "force from inverse implicit object balance over supported input and next-velocity enclosures",
+  "nominal_margins": [
+    9.1174418433765e-06,
+    1.9039531193885189,
+    0.0006149952156466825
+  ],
+  "carried_width": [
+    4.068297556045208e-06,
+    0.29323388996198885,
+    4.8733008443185085e-05
+  ],
+  "next_width": [
+    4.068297887377392e-06,
+    0.2933391270544845,
+    4.8750634461963726e-05
+  ]
+}

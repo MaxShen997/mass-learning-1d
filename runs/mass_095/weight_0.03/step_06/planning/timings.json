@@ -1,0 +1,13 @@
+[
+  {
+    "command": null,
+    "status": "accepted",
+    "physical_cost": 0.0004664177597842285,
+    "objective": 0.0004664177597842284,
+    "information": 0.0,
+    "rank": 1,
+    "ordinary_stop": "allowance_schedule_stagnation: completed=26, final_change=0.167317781, best_change=0.012748938 at iteration 16, elapsed_s=581.2, original_ok=True. This diagnostic stop does not prove convergence is impossible.",
+    "retained": "free/ordinary/outer_15",
+    "plan": "free/retained/outer_02"
+  }
+]

@@ -1,0 +1,81 @@
+{
+  "checks": {
+    "admm": true,
+    "tube": true,
+    "response": true,
+    "allowance": true,
+    "correction": true,
+    "physical": true,
+    "separation": true,
+    "supported": true,
+    "both_insertion_indices": true
+  },
+  "passed": true,
+  "rows": [
+    {
+      "iteration": 0,
+      "tube": 0.0010224422001286542,
+      "response": 10416344.192940302,
+      "shortfall": 0.0006858232093222958,
+      "correction": 6.57628426104759e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 1,
+      "tube": 0.001654499655236307,
+      "response": 0.0018581085599780288,
+      "shortfall": 0.0008377194538662397,
+      "correction": 9.862751282362101e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 2,
+      "tube": 0.0016214784458177239,
+      "response": 9.468209098734039e-07,
+      "shortfall": 0.0006277488025412336,
+      "correction": 9.859448083620194e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 3,
+      "tube": 0.0011301166755563058,
+      "response": 1.1036997139309068e-09,
+      "shortfall": 0.0010448469106439137,
+      "correction": 7.389667120564477e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 4,
+      "tube": 0.0015541192009527853,
+      "response": 0.0,
+      "shortfall": 0.0046982302686208585,
+      "correction": 3.688102144135618e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 5,
+      "tube": 5.8536279652458834e-08,
+      "response": 0.0,
+      "shortfall": 6.902413918555284e-08,
+      "correction": 1.0984230387706168e-09,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 6,
+      "tube": 0.0,
+      "response": 0.0,
+      "shortfall": 0.0,
+      "correction": 2.7770292067072924e-07,
+      "admm": true,
+      "schedule_exact": true
+    }
+  ],
+  "physical": -1.3540472435906137,
+  "separation": 0.0
+}

@@ -1,0 +1,81 @@
+{
+  "checks": {
+    "admm": true,
+    "tube": true,
+    "response": true,
+    "allowance": true,
+    "correction": true,
+    "physical": true,
+    "separation": true,
+    "supported": true,
+    "both_insertion_indices": true
+  },
+  "passed": true,
+  "rows": [
+    {
+      "iteration": 0,
+      "tube": 0.0004905492893543869,
+      "response": 1783490.501811463,
+      "shortfall": 8.192835528475251e-05,
+      "correction": 1.9162509246057518e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 1,
+      "tube": 0.00016379228470375868,
+      "response": 0.00914462603413057,
+      "shortfall": 3.771423627628296e-05,
+      "correction": 2.873873920333092e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 2,
+      "tube": 3.7357080364177676e-05,
+      "response": 2.421393468337159e-06,
+      "shortfall": 1.8009841273811122e-06,
+      "correction": 2.87290424223422e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 3,
+      "tube": 3.3923233108907117e-06,
+      "response": 0.0,
+      "shortfall": 2.3315792504863102e-07,
+      "correction": 2.153250285046536e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 4,
+      "tube": 1.3977497714953106e-07,
+      "response": 0.0,
+      "shortfall": 1.0943234821040996e-08,
+      "correction": 1.0746852929707793e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 5,
+      "tube": 2.307235357791853e-09,
+      "response": 0.0,
+      "shortfall": 1.0068534933567615e-05,
+      "correction": 3.1521037786840005e-10,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 6,
+      "tube": 4.734390505502228e-13,
+      "response": 0.0,
+      "shortfall": 0.0,
+      "correction": 8.09144799424691e-08,
+      "admm": true,
+      "schedule_exact": true
+    }
+  ],
+  "physical": -1.3986227372137943,
+  "separation": 0.0
+}

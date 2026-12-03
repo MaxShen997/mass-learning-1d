@@ -1,0 +1,37 @@
+{
+  "execution_mode": "nonsmooth",
+  "true_mass": 0.95,
+  "execution_steps": 8,
+  "horizon": 8,
+  "information_weight": 0.1,
+  "initial_state": [
+    -0.11,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "initial_mass_estimate": 1.0,
+  "initial_generators": [
+    0.1,
+    0.0
+  ],
+  "initial_previous_command": 0.0,
+  "initial_command_guess": 0.4,
+  "outer_cap": 50,
+  "outer_notice": 20,
+  "outer_stagnation_window": 10,
+  "outer_relative_improvement": 0.01,
+  "ipopt_cap": 500,
+  "ipopt_tolerance": 1e-08,
+  "nominal_tolerance": 1e-06,
+  "tube_cap": 10,
+  "tube_tolerance": 1e-07,
+  "response_tolerance": 1e-05,
+  "remainder_tolerance": 1e-10,
+  "correction_tolerance": 0.001,
+  "admm_cap": 100,
+  "admm_absolute_tolerance": 0.001,
+  "information_gap_tolerance": 0.01,
+  "schedule_change_tolerance": 0.01,
+  "negligible_trace": 1e-14
+}

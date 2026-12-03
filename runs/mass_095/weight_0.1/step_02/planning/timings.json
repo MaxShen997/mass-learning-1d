@@ -1,0 +1,38 @@
+[
+  {
+    "command": 3,
+    "status": "skipped",
+    "reason": "incoming clearance"
+  },
+  {
+    "command": 4,
+    "status": "nominal_rejected",
+    "reason": "IPOPT candidate unaccepted; SLS and execution were not run"
+  },
+  {
+    "command": 5,
+    "status": "untried_after_acceptance",
+    "physical_cost": 0.0016413946332665946,
+    "objective": -0.0970962550643368,
+    "information": 0.987376496976034
+  },
+  {
+    "command": 6,
+    "status": "accepted",
+    "physical_cost": 0.0006394279560452764,
+    "objective": -0.09879005092915043,
+    "information": 0.9942947888519571,
+    "rank": 1,
+    "plan": "slot_06/ordinary/outer_07"
+  },
+  {
+    "command": 7,
+    "status": "nominal_rejected",
+    "reason": "IPOPT candidate unaccepted; SLS and execution were not run"
+  },
+  {
+    "command": 8,
+    "status": "nominal_rejected",
+    "reason": "IPOPT candidate unaccepted; SLS and execution were not run"
+  }
+]

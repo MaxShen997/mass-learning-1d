@@ -1,0 +1,11 @@
+[
+  {
+    "command": null,
+    "status": "accepted",
+    "physical_cost": 0.0026596829772769616,
+    "objective": 0.0026596829772769616,
+    "information": 0.0,
+    "rank": 1,
+    "plan": "free/ordinary/outer_06"
+  }
+]

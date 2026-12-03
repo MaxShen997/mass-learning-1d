@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=70","wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pusher-learning"
+version = "0.1.0"
+description = "Receding-horizon mass learning through contact in a 1D sphere pusher"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy==2.3.5","scipy==1.16.3","jax==0.8.1","jaxlib==0.8.1","immrax==0.3.6","mujoco==3.17.0","mujodico==3.15.0","gpu-sls==0.1.0","cyipopt==1.7.0","matplotlib==3.9.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.setuptools.package-data]
+pusher_learning = ["push_sphere.xml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

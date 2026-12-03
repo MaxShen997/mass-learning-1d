@@ -1,0 +1,81 @@
+{
+  "checks": {
+    "admm": true,
+    "tube": true,
+    "response": true,
+    "allowance": true,
+    "correction": true,
+    "physical": true,
+    "separation": true,
+    "supported": true,
+    "both_insertion_indices": true
+  },
+  "passed": true,
+  "rows": [
+    {
+      "iteration": 0,
+      "tube": 0.0015987060861482767,
+      "response": 18169914.67853593,
+      "shortfall": 7.388521780300883e-05,
+      "correction": 8.993770471934755e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 1,
+      "tube": 0.00017466544779065163,
+      "response": 0.0004106889014493283,
+      "shortfall": 5.287184586356574e-06,
+      "correction": 1.3488366636628253e-06,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 2,
+      "tube": 7.42333789122444e-06,
+      "response": 6.830787712775971e-07,
+      "shortfall": 8.222368930396761e-08,
+      "correction": 1.3483849811298518e-06,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 3,
+      "tube": 8.75429256745391e-08,
+      "response": 4.2083508931433185e-09,
+      "shortfall": 3.830396136808559e-06,
+      "correction": 1.0106159429334724e-06,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 4,
+      "tube": 6.660004333713856e-06,
+      "response": 4.9881563526164215e-12,
+      "shortfall": 1.263217825145797e-07,
+      "correction": 5.043871304937141e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 5,
+      "tube": 1.2632178251462036e-07,
+      "response": 0.0,
+      "shortfall": 0.0,
+      "correction": 1.5027554172035664e-09,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 6,
+      "tube": 0.0,
+      "response": 0.0,
+      "shortfall": 0.0,
+      "correction": 3.797889639623254e-07,
+      "admm": true,
+      "schedule_exact": true
+    }
+  ],
+  "physical": -1.3032788578833285,
+  "separation": 0.0
+}

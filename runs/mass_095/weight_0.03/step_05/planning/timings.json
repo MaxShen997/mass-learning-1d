@@ -1,0 +1,27 @@
+[
+  {
+    "command": 6,
+    "status": "accepted",
+    "physical_cost": 0.0004621597408649174,
+    "objective": -0.029149668552917948,
+    "information": 0.9870609431260955,
+    "rank": 1,
+    "ordinary_stop": "allowance_schedule_stagnation: completed=34, final_change=0.182268488, best_change=0.0157046708 at iteration 24, elapsed_s=959.0, original_ok=True. This diagnostic stop does not prove convergence is impossible.",
+    "retained": "slot_06/ordinary/outer_23",
+    "plan": "slot_06/retained/outer_03"
+  },
+  {
+    "command": 7,
+    "status": "untried_after_acceptance",
+    "physical_cost": 0.00046215903238357517,
+    "objective": -0.02914966855114464,
+    "information": 0.9870609194509404
+  },
+  {
+    "command": 8,
+    "status": "untried_after_acceptance",
+    "physical_cost": 0.0004621583919235269,
+    "objective": -0.029149668540412524,
+    "information": 0.987060897744535
+  }
+]

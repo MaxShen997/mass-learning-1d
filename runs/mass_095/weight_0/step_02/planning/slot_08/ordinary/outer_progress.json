@@ -1,0 +1,20 @@
+{
+  "best_change": 0.009848960250864191,
+  "best_iteration": 7,
+  "meaningful_reference": 0.009848960250864191,
+  "meaningful_reference_iteration": 7,
+  "stagnation_count": 0,
+  "termination_reason": "accepted",
+  "execution_step": 2,
+  "completed_outer_iterations": 7,
+  "current_schedule_change": 0.009848960250864191,
+  "current_original_acceptance": true,
+  "current_schedule_stability": true,
+  "current_information_gap": 0.00013869808152178198,
+  "iteration_seconds": 21.560101165998276,
+  "total_planning_seconds": 138.42204097399917,
+  "outer_cap": 50,
+  "progress_notice": 20,
+  "stagnation_window": 10,
+  "meaningful_relative_improvement": 0.01
+}

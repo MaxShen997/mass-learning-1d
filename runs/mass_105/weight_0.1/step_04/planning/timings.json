@@ -1,0 +1,34 @@
+[
+  {
+    "command": 5,
+    "status": "accepted",
+    "physical_cost": 0.0029611377449305426,
+    "objective": -0.09443107140868302,
+    "information": 0.9739220915361357,
+    "rank": 1,
+    "ordinary_stop": "IPOPT candidate unaccepted; SLS and execution were not run",
+    "retained": "slot_05/ordinary/outer_06",
+    "plan": "slot_05/retained/outer_04"
+  },
+  {
+    "command": 6,
+    "status": "untried_after_acceptance",
+    "physical_cost": 0.0029611370559557266,
+    "objective": -0.09443107140794123,
+    "information": 0.9739220846389696
+  },
+  {
+    "command": 7,
+    "status": "untried_after_acceptance",
+    "physical_cost": 0.002961135976720482,
+    "objective": -0.09443107139535051,
+    "information": 0.97392207372071
+  },
+  {
+    "command": 8,
+    "status": "untried_after_acceptance",
+    "physical_cost": 0.002961136179524814,
+    "objective": -0.09443107139774591,
+    "information": 0.973922075772707
+  }
+]

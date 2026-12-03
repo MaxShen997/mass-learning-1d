@@ -1,0 +1,90 @@
+{
+  "checks": {
+    "admm": true,
+    "tube": true,
+    "response": true,
+    "allowance": true,
+    "correction": true,
+    "physical": true,
+    "separation": true,
+    "supported": true,
+    "both_insertion_indices": true
+  },
+  "passed": true,
+  "rows": [
+    {
+      "iteration": 0,
+      "tube": 0.0006665150184757782,
+      "response": 68263.7627725105,
+      "shortfall": 0.0005850606259655622,
+      "correction": 1.8993754966952906e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 1,
+      "tube": 0.0010199038915597609,
+      "response": 0.004344237070158522,
+      "shortfall": 0.000669064271526261,
+      "correction": 2.8485803422933013e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 2,
+      "tube": 0.0008929832791905849,
+      "response": 0.0,
+      "shortfall": 0.0011707142781712016,
+      "correction": 2.8476267538273923e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 3,
+      "tube": 0.0012133611768968587,
+      "response": 0.0,
+      "shortfall": 0.0016335448682316892,
+      "correction": 2.134299023632466e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 4,
+      "tube": 0.001278120784098362,
+      "response": 0.0,
+      "shortfall": 0.0019407491381052376,
+      "correction": 1.0652039722079646e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 5,
+      "tube": 0.001118328173096708,
+      "response": 0.0,
+      "shortfall": 0.0012479582684724547,
+      "correction": 3.175539597116033e-10,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 6,
+      "tube": 8.043713200583599e-05,
+      "response": 0.0,
+      "shortfall": 8.301141044677381e-05,
+      "correction": 8.020701483948456e-08,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 7,
+      "tube": 0.0,
+      "response": 0.0,
+      "shortfall": 0.0,
+      "correction": 8.000813606071756e-08,
+      "admm": true,
+      "schedule_exact": true
+    }
+  ],
+  "physical": -1.4000231941037016,
+  "separation": 0.0
+}

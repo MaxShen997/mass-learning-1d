@@ -1,0 +1,35 @@
+{
+  "status": 2,
+  "accepted": false,
+  "initial_defect": 1.7026114448912985e-07,
+  "physical_defect": 0.0022460514561264662,
+  "generator_defect": 1.0791954135891402e-11,
+  "other_defect": 0.0,
+  "worst_stage_coordinate": [
+    0,
+    1
+  ],
+  "minimum_stage_inequality": -0.00010486698428121497,
+  "minimum_terminal_inequality": 0.04698399851794391,
+  "variable_bound_excess": 0.0,
+  "propagated_generator_gap": 1.0791954135891402e-11,
+  "physical_cost": 0.005352858767965782,
+  "cost_terms": [
+    0.0015110743770965023,
+    0.0010800165011734288,
+    0.0002617928280485015,
+    0.0024999750616473498
+  ],
+  "objective": -0.09463977500185447,
+  "optimized_information": 0.9999263377290657,
+  "independently_propagated_information": 0.9999263377290689,
+  "information_score_gap": 3.219646771412954e-15,
+  "stage_information": 0.9999263376982023,
+  "message": "b'Algorithm converged to a point of local infeasibility. Problem may be infeasible.'",
+  "solver_time": 0.9384590549998393,
+  "wall_time": 0.9411436449991015,
+  "reported_iterations": null,
+  "maximum_nominal_state_change": 0.19157085180637448,
+  "maximum_command_change": 0.2500000098636476,
+  "nominal_empirical_support_margin": 0.4545367821376397
+}

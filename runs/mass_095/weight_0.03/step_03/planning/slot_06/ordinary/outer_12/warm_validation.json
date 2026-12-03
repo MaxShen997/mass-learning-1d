@@ -1,0 +1,28 @@
+{
+  "status": 0,
+  "accepted": true,
+  "initial_defect": 1.2179000025788176e-32,
+  "physical_defect": 7.45931094670027e-14,
+  "generator_defect": 0.0,
+  "other_defect": 0.0,
+  "worst_stage_coordinate": [
+    2,
+    2
+  ],
+  "minimum_stage_inequality": 0.04999999999999999,
+  "minimum_terminal_inequality": 0.05,
+  "variable_bound_excess": 0.0,
+  "propagated_generator_gap": 0.0,
+  "physical_cost": 0.00041114434680929353,
+  "cost_terms": [
+    0.00012771306418331608,
+    2.6590705547357335e-05,
+    2.945395930972842e-05,
+    0.00022738661776889173
+  ],
+  "objective": -0.029255904035878997,
+  "optimized_information": 0.9889016127562764,
+  "independently_propagated_information": 0.9889016127562764,
+  "information_score_gap": 0.0,
+  "stage_information": 0.9889016127562764
+}

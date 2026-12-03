@@ -1,0 +1,39 @@
+[
+  {
+    "command": 4,
+    "status": "skipped",
+    "reason": "incoming clearance"
+  },
+  {
+    "command": 5,
+    "status": "untried_after_acceptance",
+    "physical_cost": 0.0013598446574127011,
+    "objective": -0.02862821553085654,
+    "information": 0.9996020062756414
+  },
+  {
+    "command": 6,
+    "status": "accepted",
+    "physical_cost": 0.0001661214095326342,
+    "objective": -0.029758621606238104,
+    "information": 0.9974914338590246,
+    "rank": 1,
+    "ordinary_stop": "allowance_schedule_stagnation: completed=28, final_change=0.161517074, best_change=0.0550047879 at iteration 18, elapsed_s=745.3, original_ok=True. This diagnostic stop does not prove convergence is impossible.",
+    "retained": "slot_06/ordinary/outer_17",
+    "plan": "slot_06/retained/outer_02"
+  },
+  {
+    "command": 7,
+    "status": "untried_after_acceptance",
+    "physical_cost": 0.00023945896072424198,
+    "objective": -0.029577698981303382,
+    "information": 0.9939052647342539
+  },
+  {
+    "command": 8,
+    "status": "untried_after_acceptance",
+    "physical_cost": 0.00021725237620793004,
+    "objective": -0.029617033223165938,
+    "information": 0.9944761866457957
+  }
+]

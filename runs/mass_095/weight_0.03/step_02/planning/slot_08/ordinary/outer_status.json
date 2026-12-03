@@ -1,0 +1,12 @@
+{
+  "best_change": 0.4145847717653734,
+  "best_iteration": 12,
+  "meaningful_reference": 0.4145847717653734,
+  "meaningful_reference_iteration": 12,
+  "stagnation_count": 4,
+  "termination_reason": "independent IPOPT validation",
+  "completed_outer_iterations": 16,
+  "execution_step": 2,
+  "total_planning_seconds": 423.6361187809998,
+  "error": "pusher_learning._config.PrototypeFailure: IPOPT candidate unaccepted; SLS and execution were not run"
+}

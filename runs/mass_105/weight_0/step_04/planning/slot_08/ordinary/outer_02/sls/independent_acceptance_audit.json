@@ -1,0 +1,81 @@
+{
+  "checks": {
+    "admm": true,
+    "tube": true,
+    "response": true,
+    "allowance": true,
+    "correction": true,
+    "physical": true,
+    "separation": true,
+    "supported": true,
+    "both_insertion_indices": true
+  },
+  "passed": true,
+  "rows": [
+    {
+      "iteration": 0,
+      "tube": 0.00037770671484668554,
+      "response": 19917826.910438158,
+      "shortfall": 1.778725318477207e-05,
+      "correction": 2.537820800772439e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 1,
+      "tube": 3.722873439006833e-05,
+      "response": 0.025277467929986582,
+      "shortfall": 1.2763591941426295e-06,
+      "correction": 3.806065464201273e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 2,
+      "tube": 1.7411351397555964e-06,
+      "response": 0.005050334358167648,
+      "shortfall": 5.403222410455249e-08,
+      "correction": 3.804781125886055e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 3,
+      "tube": 4.004683517823881e-08,
+      "response": 0.00015649283552465689,
+      "shortfall": 3.093069657549591e-07,
+      "correction": 2.851694896201426e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 4,
+      "tube": 3.093104489229842e-07,
+      "response": 1.8964257886469184e-06,
+      "shortfall": 8.524776948008685e-09,
+      "correction": 1.423278790020008e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 5,
+      "tube": 1.3894139804285742e-08,
+      "response": 5.431377608748777e-05,
+      "shortfall": 4.0086261962152215e-10,
+      "correction": 4.173616719782745e-10,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 6,
+      "tube": 2.3228399726685917e-10,
+      "response": 1.3901500946945232e-06,
+      "shortfall": 5.7484160863991406e-12,
+      "correction": 1.071604274205017e-07,
+      "admm": true,
+      "schedule_exact": true
+    }
+  ],
+  "physical": -1.3952584557874024,
+  "separation": 0.0
+}

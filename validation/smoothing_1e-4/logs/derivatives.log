@@ -1,0 +1,8 @@
+/tmp/pusher-delta-7AyHjaRM/alternate/src/pusher_learning/__init__.py 0.0001
+test_model (test_reference_cases.ReferenceCases.test_model) ... ok
+test_root_jacobian (test_reference_cases.ReferenceCases.test_root_jacobian) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 6.201s
+
+OK

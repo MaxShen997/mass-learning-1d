@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/maxshen/projects/adaptive-contact-mass-learning/src/pusher_learning/planner.py", line 980, in solve_plan
+    raise PrototypeFailure("IPOPT candidate unaccepted; SLS and execution were not run")
+pusher_learning._config.PrototypeFailure: IPOPT candidate unaccepted; SLS and execution were not run

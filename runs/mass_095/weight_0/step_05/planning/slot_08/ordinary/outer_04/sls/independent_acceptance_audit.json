@@ -1,0 +1,81 @@
+{
+  "checks": {
+    "admm": true,
+    "tube": true,
+    "response": true,
+    "allowance": true,
+    "correction": true,
+    "physical": true,
+    "separation": true,
+    "supported": true,
+    "both_insertion_indices": true
+  },
+  "passed": true,
+  "rows": [
+    {
+      "iteration": 0,
+      "tube": 0.0003346927033246519,
+      "response": 7059012.830768511,
+      "shortfall": 1.304839153399367e-05,
+      "correction": 2.404043126053686e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 1,
+      "tube": 3.6642075953493365e-05,
+      "response": 0.012037725545194966,
+      "shortfall": 1.3814287502462294e-06,
+      "correction": 3.60543546741702e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 2,
+      "tube": 2.9095813075897333e-06,
+      "response": 2.3082921117666452e-05,
+      "shortfall": 1.0511880410989414e-07,
+      "correction": 3.604219529682283e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 3,
+      "tube": 1.2883992818013123e-07,
+      "response": 2.6186215786350474e-08,
+      "shortfall": 4.152951431443013e-09,
+      "correction": 2.7013728378586224e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 4,
+      "tube": 2.7487604834972555e-09,
+      "response": 0.0,
+      "shortfall": 2.1622707609786037e-08,
+      "correction": 1.3482510358097187e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 5,
+      "tube": 2.1623464014036524e-08,
+      "response": 0.0,
+      "shortfall": 1.6221256332789053e-10,
+      "correction": 3.958389373676101e-10,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 6,
+      "tube": 3.223224638582156e-14,
+      "response": 0.0,
+      "shortfall": 8.178340274965501e-16,
+      "correction": 1.0151209385857854e-07,
+      "admm": true,
+      "schedule_exact": true
+    }
+  ],
+  "physical": -1.3969804765891647,
+  "separation": 0.0
+}

@@ -1,0 +1,11 @@
+{
+  "J_error": 1.1102230246251565e-15,
+  "F0_error": 0.0,
+  "tolerance": 1e-10,
+  "nominal_dynamics_defect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

@@ -1,0 +1,10 @@
+/runs/*
+!/runs/demo_executed.ipynb
+/build/
+/dist/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
+.venv/

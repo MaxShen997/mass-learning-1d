@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "next_index": 8,
+  "absolute_deadline": 8,
+  "first_push_index": 4,
+  "weight": 0.1,
+  "mass": 0.9487374397857563,
+  "generators": [
+    0.005345849195925502,
+    0.0034329705515945596
+  ],
+  "physical": [
+    -0.09296378988161652,
+    0.00175918539640118,
+    0.013951934524726355,
+    0.016143727601230156
+  ],
+  "previous_command": -0.005156311233235101,
+  "initial_information_denominator": 0.010000000000000002
+}

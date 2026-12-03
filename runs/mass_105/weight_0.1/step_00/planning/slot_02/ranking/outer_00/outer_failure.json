@@ -1,0 +1,5 @@
+{
+  "outer": 0,
+  "operation": "independent IPOPT validation",
+  "error": "pusher_learning._config.PrototypeFailure: IPOPT candidate unaccepted; SLS and execution were not run"
+}

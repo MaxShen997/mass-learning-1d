@@ -1,0 +1,81 @@
+{
+  "checks": {
+    "admm": true,
+    "tube": true,
+    "response": true,
+    "allowance": true,
+    "correction": true,
+    "physical": true,
+    "separation": true,
+    "supported": true,
+    "both_insertion_indices": true
+  },
+  "passed": true,
+  "rows": [
+    {
+      "iteration": 0,
+      "tube": 0.0008582582970684455,
+      "response": 4156140.004613243,
+      "shortfall": 0.0006469149409686819,
+      "correction": 5.371240281899482e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 1,
+      "tube": 0.0014521507715720037,
+      "response": 0.00046425643280356016,
+      "shortfall": 0.002089618144778345,
+      "correction": 8.055494218842834e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 2,
+      "tube": 0.0018521345603687688,
+      "response": 7.07058847966947e-07,
+      "shortfall": 0.003227028366323036,
+      "correction": 8.052797153051936e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 3,
+      "tube": 0.0011155978906232551,
+      "response": 6.503339801652599e-10,
+      "shortfall": 0.0016816983653744262,
+      "correction": 6.035579503788636e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 4,
+      "tube": 0.0016817005769930774,
+      "response": 0.0,
+      "shortfall": 0.0020022027721103932,
+      "correction": 3.01228898710732e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 5,
+      "tube": 0.0002931810168750543,
+      "response": 0.0,
+      "shortfall": 0.00026909961294746196,
+      "correction": 8.977746165749011e-10,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 6,
+      "tube": 6.0754404979102006e-12,
+      "response": 0.0,
+      "shortfall": 0.0,
+      "correction": 2.2681704584265984e-07,
+      "admm": true,
+      "schedule_exact": true
+    }
+  ],
+  "physical": -1.3686750773821215,
+  "separation": 0.0
+}

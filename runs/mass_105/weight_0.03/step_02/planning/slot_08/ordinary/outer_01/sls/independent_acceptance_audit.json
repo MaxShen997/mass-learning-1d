@@ -1,0 +1,72 @@
+{
+  "checks": {
+    "admm": true,
+    "tube": true,
+    "response": true,
+    "allowance": true,
+    "correction": true,
+    "physical": true,
+    "separation": true,
+    "supported": true,
+    "both_insertion_indices": true
+  },
+  "passed": true,
+  "rows": [
+    {
+      "iteration": 0,
+      "tube": 0.0025310573501719745,
+      "response": 105698068.89446475,
+      "shortfall": 0.00010575650040786533,
+      "correction": 7.158891792101835e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 1,
+      "tube": 0.00015767199851285298,
+      "response": 0.30125854915714295,
+      "shortfall": 5.004749426593938e-06,
+      "correction": 1.0736512455183565e-06,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 2,
+      "tube": 4.582151736085005e-06,
+      "response": 0.0017506550100766535,
+      "shortfall": 1.375737905133284e-07,
+      "correction": 1.0732915746855066e-06,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 3,
+      "tube": 6.739178824970854e-08,
+      "response": 1.9847532104949386e-06,
+      "shortfall": 2.420210418882453e-08,
+      "correction": 8.044332735466989e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 4,
+      "tube": 2.4218605577160796e-08,
+      "response": 3.631469089811648e-05,
+      "shortfall": 7.452195338413219e-10,
+      "correction": 4.014841204268955e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 5,
+      "tube": 7.458477563858368e-10,
+      "response": 1.0142034841563918e-09,
+      "shortfall": 2.0662160811523236e-11,
+      "correction": 1.1951487895967266e-09,
+      "admm": true,
+      "schedule_exact": true
+    }
+  ],
+  "physical": -1.3401132669720375,
+  "separation": 0.0
+}

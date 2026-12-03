@@ -1,0 +1,30 @@
+[
+  {
+    "command": 5,
+    "status": "skipped",
+    "reason": "incoming clearance"
+  },
+  {
+    "command": 6,
+    "status": "untried_after_acceptance",
+    "physical_cost": 0.001915778288467329,
+    "objective": 0.0019157782884673294,
+    "information": 0.999650481572049
+  },
+  {
+    "command": 7,
+    "status": "untried_after_acceptance",
+    "physical_cost": 0.00017280275316052055,
+    "objective": 0.00017280275316052053,
+    "information": 0.9936671543092073
+  },
+  {
+    "command": 8,
+    "status": "accepted",
+    "physical_cost": 4.136968220014885e-05,
+    "objective": 4.136968220014885e-05,
+    "information": 0.8901963366560967,
+    "rank": 1,
+    "plan": "slot_08/ordinary/outer_05"
+  }
+]

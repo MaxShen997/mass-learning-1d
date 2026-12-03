@@ -1,0 +1,81 @@
+{
+  "checks": {
+    "admm": true,
+    "tube": true,
+    "response": true,
+    "allowance": true,
+    "correction": true,
+    "physical": true,
+    "separation": true,
+    "supported": true,
+    "both_insertion_indices": true
+  },
+  "passed": true,
+  "rows": [
+    {
+      "iteration": 0,
+      "tube": 0.0009305947995468016,
+      "response": 4041379.651297512,
+      "shortfall": 0.000842028940348804,
+      "correction": 5.686526814460984e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 1,
+      "tube": 0.0017987494314168565,
+      "response": 0.0004551778700023215,
+      "shortfall": 0.0028692506896567534,
+      "correction": 8.528343806869723e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 2,
+      "tube": 0.0018718561600118422,
+      "response": 6.68368913013213e-07,
+      "shortfall": 0.00281983027357667,
+      "correction": 8.52548844290595e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 3,
+      "tube": 0.0012219054098054805,
+      "response": 6.001509682211006e-10,
+      "shortfall": 0.001881345114969068,
+      "correction": 6.389862109548393e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 4,
+      "tube": 0.0013280742396397458,
+      "response": 0.0,
+      "shortfall": 0.0024610737829505003,
+      "correction": 3.18910739952174e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 5,
+      "tube": 0.00246107379736273,
+      "response": 0.0,
+      "shortfall": 0.00294267532259683,
+      "correction": 9.504745670925458e-10,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 6,
+      "tube": 1.4416200004585544e-11,
+      "response": 0.0,
+      "shortfall": 1.6363372462580017e-11,
+      "correction": 2.4013098104546167e-07,
+      "admm": true,
+      "schedule_exact": true
+    }
+  ],
+  "physical": -1.3674582331847753,
+  "separation": 0.0
+}

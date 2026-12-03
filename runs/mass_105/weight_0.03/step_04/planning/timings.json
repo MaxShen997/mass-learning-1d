@@ -1,0 +1,28 @@
+[
+  {
+    "command": 5,
+    "status": "skipped",
+    "reason": "incoming clearance"
+  },
+  {
+    "command": 6,
+    "status": "ranked",
+    "physical_cost": 0.00102327631458891,
+    "objective": -0.0281638638821756,
+    "information": 0.9729046732254838
+  },
+  {
+    "command": 7,
+    "status": "ranked",
+    "physical_cost": 0.0010232731463780866,
+    "objective": -0.028163863883090688,
+    "information": 0.9729045676489592
+  },
+  {
+    "command": 8,
+    "status": "ranked",
+    "physical_cost": 0.001023272602268109,
+    "objective": -0.028163863878220025,
+    "information": 0.9729045493496047
+  }
+]

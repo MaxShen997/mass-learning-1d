@@ -1,0 +1,15 @@
+diff --git a/src/gpu_sls/gpu_admm.py b/src/gpu_sls/gpu_admm.py
+index aae7773..a5847d7 100644
+--- a/src/gpu_sls/gpu_admm.py
++++ b/src/gpu_sls/gpu_admm.py
+@@ -698,7 +698,9 @@ def constrained_solve(cfg: ADMMConfig, Q, q, R, r, M, A, B, c, C, D, f, w, y, rh
+         + jnp.einsum("tmi,ti->tm", D, u_bar)
+     )
+     primal_residual_flat = (z_final - w_bar).reshape(-1)
+-    primal_worst_flat_index = jnp.argmax(jnp.abs(primal_residual_flat))
++    primal_worst_flat_index = jnp.argmax(
++    jnp.abs(primal_residual_flat)
++).astype(jnp.int32)
+     z_flat = z_final.reshape(-1)
+     w_flat = w_bar.reshape(-1)
+     primal_worst_z = z_flat[primal_worst_flat_index]

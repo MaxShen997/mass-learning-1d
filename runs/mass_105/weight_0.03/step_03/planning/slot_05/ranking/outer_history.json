@@ -1,0 +1,12 @@
+[
+  {
+    "outer": 0,
+    "accepted": false,
+    "first_failure": "IPOPT termination or independent nominal validation",
+    "ipopt_status": -1,
+    "worst_stage_coordinate": [
+      0,
+      1
+    ]
+  }
+]

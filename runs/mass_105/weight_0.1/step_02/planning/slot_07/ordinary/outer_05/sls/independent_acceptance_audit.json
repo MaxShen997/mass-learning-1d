@@ -1,0 +1,81 @@
+{
+  "checks": {
+    "admm": true,
+    "tube": true,
+    "response": true,
+    "allowance": true,
+    "correction": true,
+    "physical": true,
+    "separation": true,
+    "supported": true,
+    "both_insertion_indices": true
+  },
+  "passed": true,
+  "rows": [
+    {
+      "iteration": 0,
+      "tube": 0.0015699105171526446,
+      "response": 18107041.45910065,
+      "shortfall": 7.055562743197314e-05,
+      "correction": 8.871629801898666e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 1,
+      "tube": 0.0001648077348652279,
+      "response": 0.0004134380337175748,
+      "shortfall": 4.92401449261482e-06,
+      "correction": 1.3305186951687338e-06,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 2,
+      "tube": 8.618633872785266e-06,
+      "response": 6.979121077369797e-07,
+      "shortfall": 1.4067642778973236e-07,
+      "correction": 1.33007314571901e-06,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 3,
+      "tube": 1.134229819603743e-07,
+      "response": 4.2973450910444525e-09,
+      "shortfall": 6.175743049547863e-12,
+      "correction": 9.968911913473994e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 4,
+      "tube": 6.287635885039722e-12,
+      "response": 5.0926474211918845e-12,
+      "shortfall": 2.81640037791517e-09,
+      "correction": 4.975372378928993e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 5,
+      "tube": 5.1507052045794005e-09,
+      "response": 0.0,
+      "shortfall": 1.2360835468518908e-10,
+      "correction": 1.4823910828518877e-09,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 6,
+      "tube": 9.249626618020729e-11,
+      "response": 0.0,
+      "shortfall": 0.0,
+      "correction": 3.746312840277063e-07,
+      "admm": true,
+      "schedule_exact": true
+    }
+  ],
+  "physical": -1.3059590120294267,
+  "separation": 0.0
+}

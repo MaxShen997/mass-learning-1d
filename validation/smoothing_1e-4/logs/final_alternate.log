@@ -1,0 +1,9 @@
+/tmp/pusher-delta-7AyHjaRM/alternate/src/pusher_learning/__init__.py 0.0001
+test_bounds (test_reference_cases.ReferenceCases.test_bounds) ... /tmp/pusher-delta-7AyHjaRM/alternate/src/pusher_learning/dynamics.py:100: DeprecationWarning: Accessing `contact` directly from `Data` is deprecated. Access it via `data._impl.contact` instead.
+  return jnp.r_[d.qpos, d.qvel], d.qfrc_constraint, d.contact.dist
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 37.276s
+
+OK

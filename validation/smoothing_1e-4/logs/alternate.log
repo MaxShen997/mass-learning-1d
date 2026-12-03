@@ -1,0 +1,55 @@
+/tmp/pusher-delta-7AyHjaRM/alternate/src/pusher_learning/__init__.py 0.0001
+{
+  "delta_m": 0.0001,
+  "seed": 271828,
+  "containment_atol": 1e-10,
+  "shallow": {
+    "cells": 64,
+    "sides": [
+      "active"
+    ],
+    "samples": 129,
+    "active_touching_separated": [
+      129,
+      0,
+      0
+    ],
+    "largest_reference_step_difference": 2.2898349882893854e-16,
+    "largest_sampled_excess": {
+      "remainder": 0.0,
+      "mismatch": 0.0,
+      "full_residual": 0.0
+    },
+    "raw_allowance": [
+      8.9137719128312e-05,
+      4.080087542566317e-05,
+      0.004416885956415599,
+      0.0020000437712831584
+    ]
+  },
+  "stage6": {
+    "cells": 384,
+    "sides": [
+      "active",
+      "inactive"
+    ],
+    "samples": 174,
+    "active_touching_separated": [
+      133,
+      3,
+      38
+    ],
+    "largest_reference_step_difference": 2.7755575615628914e-16,
+    "largest_sampled_excess": {
+      "remainder": 0.0,
+      "mismatch": 0.0,
+      "full_residual": 0.0
+    },
+    "raw_allowance": [
+      0.004678044795938978,
+      0.001858783311809132,
+      0.2338622397969489,
+      0.0928991655904566
+    ]
+  }
+}

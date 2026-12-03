@@ -1,0 +1,99 @@
+{
+  "checks": {
+    "admm": true,
+    "tube": true,
+    "response": true,
+    "allowance": true,
+    "correction": true,
+    "physical": true,
+    "separation": true,
+    "supported": true,
+    "both_insertion_indices": true
+  },
+  "passed": true,
+  "rows": [
+    {
+      "iteration": 0,
+      "tube": 0.0016089625220452296,
+      "response": 7187231.142429811,
+      "shortfall": 0.0013933217845758477,
+      "correction": 1.508555317399746e-06,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 1,
+      "tube": 0.002917485883677066,
+      "response": 0.004669921578130933,
+      "shortfall": 0.0035569075472374184,
+      "correction": 1.5079244298209568e-06,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 2,
+      "tube": 0.008178110006305445,
+      "response": 4.238268205943927e-06,
+      "shortfall": 0.019262833808323925,
+      "correction": 1.1300966960112715e-06,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 3,
+      "tube": 0.013731332116886963,
+      "response": 4.790046623937717e-09,
+      "shortfall": 0.01752193251546804,
+      "correction": 5.639244618135289e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 4,
+      "tube": 0.009464249073511125,
+      "response": 0.0,
+      "shortfall": 0.012690399223478727,
+      "correction": 1.821550016923003e-09,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 5,
+      "tube": 0.0025733351368410484,
+      "response": 0.0,
+      "shortfall": 0.003242094985581298,
+      "correction": 4.247600033296501e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 6,
+      "tube": 0.0004153243748418467,
+      "response": 0.0,
+      "shortfall": 0.0012270479259936656,
+      "correction": 4.236368145405759e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 7,
+      "tube": 8.81342910895172e-05,
+      "response": 0.0,
+      "shortfall": 0.0001176448737609248,
+      "correction": 2.1104691868670053e-07,
+      "admm": true,
+      "schedule_exact": true
+    },
+    {
+      "iteration": 8,
+      "tube": 0.0,
+      "response": 0.0,
+      "shortfall": 0.0,
+      "correction": 8.750940014521844e-10,
+      "admm": true,
+      "schedule_exact": true
+    }
+  ],
+  "physical": -1.2785312210898419,
+  "separation": 0.0
+}

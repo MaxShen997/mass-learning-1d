@@ -1,0 +1,29 @@
+name: pusher-learning
+channels: [conda-forge]
+dependencies:
+  - python=3.12.16
+  - ipopt=3.14.20
+  - cyipopt=1.7.0
+  - libblas=*=*blis
+  - setuptools=84.2.1
+  - wheel
+  - pip
+  - cddlib
+  - pip:
+      - numpy==2.3.5
+      - scipy==1.16.3
+      - jax==0.8.1
+      - jaxlib==0.8.1
+      - mujoco==3.17.0
+      - matplotlib==3.9.4
+      - lineax==0.1.0
+      - linrax==0.3.0
+      - sparsediffpy==0.6.1
+      - equinox==0.13.8
+      - pycddlib==2.1.8.post1
+      - ipykernel==7.4.0
+      - nbconvert==7.17.2
+      - jupyterlab==4.6.5
+      - trajax @ git+https://github.com/google/trajax@c94a637c5a397b3d4100153f25b4b165507b5b20
+      - immrax @ git+https://github.com/keyis2/immrax@17098034e8343bfc9f008c4988fa1c85433a8990
+      - mujodico @ git+https://github.com/wei-chen-li/mujodico@7f903ae973a07b34c73d1d995f9a3da497e679b8
